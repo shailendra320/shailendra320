@@ -15,24 +15,94 @@
 <img src="https://img.shields.io/github/followers/shailendra320?style=for-the-badge&color=24283b&logo=github&logoColor=7aa2f7"/>
 
 </div>
-
----
-
 ---
 
 ## 01 / Developer Profile
 
 ### Engineering Ideas Into Reality.
 
-I am a Bachelor of Computer Applications (BCA) student 
-and aspiring Full Stack Developer passionate about 
-software engineering and modern technologies.
+I am a **BCA student and aspiring Full Stack Developer** passionate about building modern, scalable, secure and user-friendly software applications.
 
-My focus is on building scalable, secure, reliable, 
-and user-friendly digital solutions that solve 
-real-world problems.
+<img src="https://img.shields.io/badge/STATUS-ACTIVELY_DEVELOPING-0d1117?style=flat-square&logo=github&logoColor=3fb950" />
 
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY_DEVELOPING-0d1117?style=for-the-badge&logo=github&logoColor=3fb950"/>
+### Core Technical Domains
+
+<div align="center">
+<table width="100%">
+<tr>
+<td width="400" align="center" valign="middle">
+<br>
+<img width="38" src="https://cdn.simpleicons.org/python/58A6FF"/>
+<br><br>
+<b>Software Engineering</b>
+<br>
+<sub>Application Development</sub>
+<br><br>
+</td>
+<td width="400" align="center" valign="middle">
+<br>
+<img width="38" src="https://cdn.simpleicons.org/react/58A6FF"/>
+<br><br>
+<b>Full Stack Development</b>
+<br>
+<sub>Frontend &amp; Backend</sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br>
+<img width="38" src="https://cdn.simpleicons.org/tensorflow/58A6FF"/>
+<br><br>
+<b>Artificial Intelligence</b>
+<br>
+<sub>Intelligent Systems</sub>
+<br><br>
+</td>
+<td align="center" valign="middle">
+<br>
+<img width="38" src="https://cdn.simpleicons.org/cloudflare/58A6FF"/>
+<br><br>
+<b>Cloud Computing</b>
+<br>
+<sub>Cloud Infrastructure</sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br>
+<img width="38" src="https://cdn.simpleicons.org/postgresql/58A6FF"/>
+<br><br>
+<b>Database Management</b>
+<br>
+<sub>SQL &amp; Database Design</sub>
+<br><br>
+</td>
+<td align="center" valign="middle">
+<br>
+<img width="38" src="https://cdn.simpleicons.org/docker/58A6FF"/>
+<br><br>
+<b>System Architecture</b>
+<br>
+<sub>Scalable Solutions</sub>
+<br><br>
+</td>
+</tr>
+</table>
+</div>
+
+<div align="center">
+
+<sub>DEVELOPMENT PHILOSOPHY</sub>
+
+<h3>DESIGN · DEVELOP · INNOVATE</h3>
+
+<i>Building technology that makes a difference.</i>
+
+</div>
+
+---
 
 ---
 
