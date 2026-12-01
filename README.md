@@ -72,8 +72,6 @@ user-friendly software applications.
 
 ## 04 / Activity Graph
 
-## 04 / Activity Graph
-
 <p align="center">
   <img width="100%"
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shailendra320&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true"
