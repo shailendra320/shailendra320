@@ -162,14 +162,111 @@ user-friendly software applications.
 
 </div>
 
-## About Me
+---
 
-- BCA Student
-- Full Stack Developer in Training
-- Interested in AI and Cloud Computing
-- Building real-world software applications
+## 08 / Developer Identity
+
+<div align="center">
+
+<h2>&lt; Developer /&gt;</h2>
+
+<b>E N G I N E E R &nbsp; I N &nbsp; T H E &nbsp; M A K I N G</b>
+
+<p>
+Transforming ideas into scalable digital solutions.
+</p>
+
+<img src="https://img.shields.io/badge/BCA-Student-0d1117?style=for-the-badge&logo=academia&logoColor=58a6ff"/>
+<img src="https://img.shields.io/badge/Full_Stack-Developer-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff"/>
+
+</div>
+
+<table align="center" width="100%">
+
+<tr>
+<td><b>01 / Education</b></td>
+<td>Bachelor of Computer Applications</td>
+</tr>
+
+<tr>
+<td><b>02 / Specialization</b></td>
+<td>Full Stack Development</td>
+</tr>
+
+<tr>
+<td><b>03 / Exploring</b></td>
+<td>Artificial Intelligence, Cloud Computing & Software Architecture</td>
+</tr>
+
+<tr>
+<td><b>04 / Current Focus</b></td>
+<td>Scalable Web & Mobile Applications</td>
+</tr>
+
+<tr>
+<td><b>05 / Mission</b></td>
+<td>Build Technology That Solves Real Problems</td>
+</tr>
+
+<tr>
+<td><b>06 / Career Goal</b></td>
+<td>Professional Software Engineer</td>
+</tr>
+
+</table>
 
 ---
+
+<div align="center">
+
+<h3>THE DEVELOPER PHILOSOPHY</h3>
+
+<table>
+<tr>
+
+<td align="center">
+<h2>01</h2>
+<b>BUILD</b>
+</td>
+
+<td align="center">
+<h2>02</h2>
+<b>LEARN</b>
+</td>
+
+<td align="center">
+<h2>03</h2>
+<b>IMPROVE</b>
+</td>
+
+<td align="center">
+<h2>04</h2>
+<b>REPEAT</b>
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<i>
+Code with purpose. Build with passion.
+Evolve without limits.
+</i>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/STATUS-CONTINUOUSLY_LEARNING-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff"/>
+
+<br><br>
+
+<b>T H E &nbsp; J O U R N E Y &nbsp; C O N T I N U E S</b>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:1f304a&height=130&section=footer"/>
+
+</div>
 
 ## Technologies & Skills
 
