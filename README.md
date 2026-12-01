@@ -149,17 +149,6 @@ user-friendly software applications.
 
 ---
 
-## GitHub Analytics Dashboard
-
-<p align="center">
-  <img src="./assets/cards.dark.svg"
-       alt="GitHub Analytics Dashboard"
-       width="100%" />
-</p>
-
----
----
-
 ## Contribution Snake
 
 <picture>
