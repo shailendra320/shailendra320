@@ -227,7 +227,7 @@ I am a **BCA student and aspiring Full Stack Developer** passionate about buildi
 
 </div>
 
-<table align="center" width="100%">
+<table align="center" width="500">
 
 <tr>
 <td><b>01 / Education</b></td>
