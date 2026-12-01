@@ -221,15 +221,6 @@ I am a **BCA student and aspiring Full Stack Developer** passionate about buildi
 
 ## 08 / Developer Identity
 
-<div align="center">
-
-<h2>&lt; Developer /&gt;</h2>
-
-<b>E N G I N E E R &nbsp; I N &nbsp; T H E &nbsp; M A K I N G</b>
-
-<p>
-Transforming ideas into scalable digital solutions.
-</p>
 
 <img src="https://img.shields.io/badge/BCA-Student-0d1117?style=for-the-badge&logo=academia&logoColor=58a6ff"/>
 <img src="https://img.shields.io/badge/Full_Stack-Developer-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff"/>
