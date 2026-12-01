@@ -94,14 +94,6 @@ I am a **BCA student and aspiring Full Stack Developer** passionate about buildi
 
 <div align="center">
 
-<sub>DEVELOPMENT PHILOSOPHY</sub>
-
-<h3>DESIGN · DEVELOP · INNOVATE</h3>
-
-<i>Building technology that makes a difference.</i>
-
-</div>
-
 ## 02 / Technology Stack
 
 ### Programming Languages
