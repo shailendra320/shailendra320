@@ -1,10 +1,14 @@
-
-name: Advanced GitHub Dashboard
+name: GitHub Analytics Dashboard
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/dashboard.yml"
 
 permissions:
   contents: write
@@ -14,37 +18,17 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Repository
+      - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Generate Dashboard
+      - name: Generate Analytics Dashboard
         uses: seijikohara/profile-cards-action@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          username: ${{ github.repository_owner }}
+          username: shailendra320
           cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
           layout: combined
           output-dir: assets
-          themes: light,dark
+          themes: dark
           palette: blue
           commit: true
-
-  snake:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
-
-      - name: Publish Animation
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
