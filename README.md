@@ -18,17 +18,103 @@
 
 ---
 
+---
+
 ## 01 / Developer Profile
 
-I am a BCA student and aspiring Full Stack Developer
-passionate about building modern, scalable and
-user-friendly software applications.
+### Engineering Ideas Into Reality.
 
-- Software Development
-- Full Stack Web Development
-- Artificial Intelligence
-- Cloud Computing
-- Database Management
+I am a Bachelor of Computer Applications (BCA) student 
+and aspiring Full Stack Developer passionate about 
+software engineering and modern technologies.
+
+My focus is on building scalable, secure, reliable, 
+and user-friendly digital solutions that solve 
+real-world problems.
+
+<img src="https://img.shields.io/badge/STATUS-ACTIVELY_DEVELOPING-0d1117?style=for-the-badge&logo=github&logoColor=3fb950"/>
+
+---
+
+### ▰ Core Technical Domains
+
+<table>
+<tr>
+
+<td align="center" width="300">
+<img width="45" src="https://cdn.simpleicons.org/python/58A6FF"/>
+<br><br>
+<b>Software Engineering</b>
+<br>
+<sub>Application Development</sub>
+</td>
+
+<td align="center" width="300">
+<img width="45" src="https://cdn.simpleicons.org/react/58A6FF"/>
+<br><br>
+<b>Full Stack Development</b>
+<br>
+<sub>Frontend & Backend</sub>
+</td>
+
+</tr>
+<tr>
+
+<td align="center">
+<img width="45" src="https://cdn.simpleicons.org/tensorflow/58A6FF"/>
+<br><br>
+<b>Artificial Intelligence</b>
+<br>
+<sub>AI & Intelligent Systems</sub>
+</td>
+
+<td align="center">
+<img width="45" src="https://cdn.simpleicons.org/cloudflare/58A6FF"/>
+<br><br>
+<b>Cloud Computing</b>
+<br>
+<sub>Cloud Infrastructure</sub>
+</td>
+
+</tr>
+<tr>
+
+<td align="center">
+<img width="45" src="https://cdn.simpleicons.org/postgresql/58A6FF"/>
+<br><br>
+<b>Database Engineering</b>
+<br>
+<sub>Data Management</sub>
+</td>
+
+<td align="center">
+<img width="45" src="https://cdn.simpleicons.org/docker/58A6FF"/>
+<br><br>
+<b>System Architecture</b>
+<br>
+<sub>Scalable Applications</sub>
+</td>
+
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<h3>CURRENT MISSION</h3>
+
+<h2>LEARN. DEVELOP. INNOVATE.</h2>
+
+<i>Building meaningful technology for real-world challenges.</i>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE_ENGINEERING-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=58a6ff"/>
+
+</div>
+
+---
 
 ---
 
