@@ -97,31 +97,65 @@ user-friendly software applications.
 <img width="100%" src="https://raw.githubusercontent.com/shailendra320/shailendra320/output/snake-dark.svg"/>
 
 </div>
-
 ---
 
-## 07 / Project Portfolio
+## 07 / 🚀 Project Portfolio
 
-<div align="center">
+<table>
+<tr>
+<th>Project</th>
+<th>Description</th>
+<th>Technology Stack</th>
+</tr>
 
-| Project | Technology |
-| :--- | :--- |
-| AI Business Platform | Flask & PostgreSQL |
-| Vandana Learning | React Native |
-| Attendance Management | Python & SQLite |
-| Bus Reservation System | Java |
-| Personal Portfolio | HTML, CSS & JS |
+<tr>
+<td>🤖 <b>AI Business Platform</b></td>
+<td>Intelligent business management and analytics platform.</td>
+<td>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+</td>
+</tr>
 
-<a href="https://github.com/shailendra320?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-24283b?style=for-the-badge&logo=github&logoColor=7aa2f7"/>
-</a>
+<tr>
+<td>🎓 <b>Vandana Learning</b></td>
+<td>Modern digital education and learning application.</td>
+<td>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo">
+</td>
+</tr>
 
-</div>
+<tr>
+<td>📊 <b>Attendance Management</b></td>
+<td>Smart student attendance and reporting system.</td>
+<td>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite">
+</td>
+</tr>
+
+<tr>
+<td>🚌 <b>Bus Reservation System</b></td>
+<td>Bus booking, passenger and reservation management.</td>
+<td>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+</td>
+</tr>
+
+<tr>
+<td>🌐 <b>Personal Portfolio</b></td>
+<td>Professional developer portfolio and project showcase.</td>
+<td>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+</td>
+</tr>
+
+</table>
 
 ---
-
-<div align="center">
-
 **BUILD. LEARN. IMPROVE. REPEAT.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:24283b&height=100&section=footer"/>
