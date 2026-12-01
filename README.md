@@ -39,7 +39,7 @@ I am a **BCA student and aspiring Full Stack Developer** passionate about buildi
 <sub>Application Development</sub>
 <br><br>
 </td>
-<td width="400" align="center" valign="middle">
+<td width="500" align="center" valign="middle">
 <br>
 <img width="38" src="https://cdn.simpleicons.org/react/58A6FF"/>
 <br><br>
